@@ -4,6 +4,6 @@ export class HomePage {
   readonly authLink: Locator;
 
   constructor(private page: Page) {
-    this.authLink = page.getByRole("link", { name: " Signup / Login" });
+    this.authLink = page.getByRole("link", { name: "Signup / Login" });
   }
 }

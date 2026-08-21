@@ -1,12 +1,7 @@
 import { SignUpUser } from "../types/SignUpUser.js";
 
 export const SIGNUP_DATA = {
-  authPage: {
-    name: "Ele",
-    email: "aspirinaroza@gmail.com",
-  },
-
-  signUpPage: {
+  signUp: {
     basicUser: {
       name: "Ele",
       email: "aspirinaroza@gmail.com",
@@ -24,7 +19,7 @@ export const SIGNUP_DATA = {
     completeUser: {
       title: "Mrs",
       name: "Ele",
-      email: "aspirinaroza@gmail.com",
+      email: "aspirinarosa@gmail.com",
       password: "test",
       dateOfBirth: {
         day: "29",

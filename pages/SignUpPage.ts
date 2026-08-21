@@ -58,10 +58,10 @@ export class SignUpPage {
         }
         await this.name.fill(user.name);
         await this.password.fill(user.password);
-        if (user.dateofBirth) {
-            await this.birthDateDayDropdown.selectOption(user.dateofBirth.day);
-            await this.birthDateMonthDropdown.selectOption(user.dateofBirth.month);
-            await this.birthDateYearDropdown.selectOption(user.dateofBirth.year);
+        if (user.dateOfBirth) {
+            await this.birthDateDayDropdown.selectOption(user.dateOfBirth.day);
+            await this.birthDateMonthDropdown.selectOption(user.dateOfBirth.month);
+            await this.birthDateYearDropdown.selectOption(user.dateOfBirth.year);
 
         }
         if (user.newsletterSignUpCheck) {

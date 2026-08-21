@@ -1,23 +1,18 @@
 import { test } from "../fixtures/pages.js";
 import { expect } from "@playwright/test";
 
-import { SIGNUP_DATA } from "../data/signUp.js";
-
-test.beforeEach(async ({ homePage }) => {
-  await homePage.authLink.click();
-});
-
 test.describe("Sign up", () => {
   (test("Successful registration for a new user using mandatory fields", async ({
     authPage,
     signUpPage,
     accountCreatedPage,
+    basicUser
   }) => {
     await authPage.signUp(
-      SIGNUP_DATA.authPage.name,
-      SIGNUP_DATA.authPage.email,
+      basicUser.name,
+      basicUser.email
     );
-    await signUpPage.signUp(SIGNUP_DATA.signUpPage.basicUser);
+    await signUpPage.signUp(basicUser);
     await expect(accountCreatedPage.accountTitle).toHaveText(
       "Account Created!",
     );
@@ -27,12 +22,13 @@ test.describe("Sign up", () => {
       authPage,
       signUpPage,
       accountCreatedPage,
+      completeUser
     }) => {
       await authPage.signUp(
-        SIGNUP_DATA.authPage.name,
-        SIGNUP_DATA.authPage.email,
+        completeUser.name,
+        completeUser.email,
       );
-      await signUpPage.signUp(SIGNUP_DATA.signUpPage.completeUser);
+      await signUpPage.signUp(completeUser);
       await expect(accountCreatedPage.accountTitle).toHaveText(
         "Account Created!",
       );
